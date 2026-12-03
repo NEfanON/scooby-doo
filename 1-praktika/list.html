@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
@@ -7,150 +8,154 @@
 <body>
     <header>
         <h1>Мир Скуби-Ду</h1>
-            <a href="index.html">Главная страница</a><br>
-            <b>Список мультфильмов</b>
+        <a href="index.html">Главная страница</a><br>
+        <b>Список мультфильмов</b>
     </header>
     <hr>
-    <main>
-        <details open>
-            <summary>График</summary>
-            <form>
-                <p><b>Значение по оси OX</b></p>
-                <label><input type="radio" name="x" value="type" checked> Тип</label><br>
-                <label><input type="radio" name="x" value="year"> Год выпуска</label>
-                <p><b>Значение по оси OY</b></p>
-                <label><input type="checkbox" name="y" value="count"> Количество произведений</label><br>
-                <label><input type="checkbox" name="y" value="max"> Максимальная продолжительность</label><br>
-                <label><input type="checkbox" name="y" value="min"> Минимальная продолжительность</label><br>
-                <label><input type="checkbox" name="y" value="avg"> Средняя продолжительность</label>
-                <p><input type="button" value="Построить"></p>
-            </form>
-            <p>Здесь будет график</p>
-        </details>
-        <hr>
-        <details open>
-            <summary>Фильтр</summary>
-            <form>
-                <p><label>Название: <input type="text" name="title"></label></p>
-                <p><label>Тип: <input type="text" name="type"></label></p>
-                <p>Год выпуска: <label>от <input type="number" name="yearFrom"></label> <label>до <input type="number" name="yearTo"></label></p>
-                <p>Продолжительность: <label>от <input type="number" name="durationFrom"></label> <label>до <input type="number" name="durationTo"></label></p>
-                <input type="button" value="Найти">
-                <input type="reset" value="Очистить">
-            </form>
-        </details>
-        <hr>
-        <details open>
-            <summary>Сортировка</summary>
-            <form>
-                <p>
-                    <label>
-                        Первый уровень:
-                        <select name="sort1">
-                            <option>Нет</option>
-                            <option>Название</option>
-                            <option>Тип</option>
-                            <option>Год выпуска</option>
-                            <option>Продолжительность</option>
-                        </select>
-                    </label>
-                    <label>По убыванию <input type="checkbox" name="desc1"></label>
-                </p>
-                <p>
-                    <label>
-                        Второй уровень:
-                        <select name="sort2">
-                            <option>Нет</option>
-                            <option>Название</option>
-                            <option>Тип</option>
-                            <option>Год выпуска</option>
-                            <option>Продолжительность</option>
-                        </select>
-                    </label>
-                    <label>По убыванию <input type="checkbox" name="desc2"></label>
-                </p>
-                <p>
-                    <label>
-                        Третий уровень:
-                        <select name="sort3">
-                            <option>Нет</option>
-                            <option>Название</option>
-                            <option>Тип</option>
-                            <option>Год выпуска</option>
-                            <option>Продолжительность</option>
-                        </select>
-                    </label>
-                    <label>По убыванию <input type="checkbox" name="desc3"></label>
-                </p>
-                <input type="button" value="Сортировать">
-            </form>
-        </details>
-        <hr>
-
-        <h2>Список мультфильмов и фильмов</h2>
-        <table border="1" cellpadding="5">
-            <thead>
-                <tr>
-                    <th>Название</th>
-                    <th>Тип</th>
-                    <th>Год выпуска</th>
-                    <th>Продолжительность, мин</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>Скуби-Ду и братья Бу</td><td>Мультфильм</td><td>1987</td><td>93</td></tr>
-                <tr><td>Скуби-Ду и школа монстров</td><td>Мультфильм</td><td>1988</td><td>92</td></tr>
-                <tr><td>Скуби-Ду и упорный оборотень</td><td>Мультфильм</td><td>1988</td><td>92</td></tr>
-                <tr><td>Скуби-Ду: Арабские ночи</td><td>Мультфильм</td><td>1994</td><td>69</td></tr>
-                <tr><td>Скуби-Ду на острове мертвецов</td><td>Мультфильм</td><td>1998</td><td>77</td></tr>
-                <tr><td>Скуби-Ду и призрак ведьмы</td><td>Мультфильм</td><td>1999</td><td>66</td></tr>
-                <tr><td>Скуби-Ду и нашествие инопланетян</td><td>Мультфильм</td><td>2000</td><td>74</td></tr>
-                <tr><td>Скуби-Ду и киберпогоня</td><td>Мультфильм</td><td>2001</td><td>74</td></tr>
-                <tr><td>Скуби-Ду</td><td>Фильм</td><td>2002</td><td>86</td></tr>
-                <tr><td>Скуби-Ду и легенда о вампире</td><td>Мультфильм</td><td>2003</td><td>72</td></tr>
-                <tr><td>Скуби-Ду и монстр из Мексики</td><td>Мультфильм</td><td>2003</td><td>75</td></tr>
-                <tr><td>Скуби-Ду 2: Монстры на свободе</td><td>Фильм</td><td>2004</td><td>93</td></tr>
-                <tr><td>Скуби-Ду и Лох-несское чудовище</td><td>Мультфильм</td><td>2004</td><td>74</td></tr>
-                <tr><td>Алоха, Скуби-Ду!</td><td>Мультфильм</td><td>2005</td><td>74</td></tr>
-                <tr><td>Скуби-Ду: Где моя мумия?</td><td>Мультфильм</td><td>2005</td><td>75</td></tr>
-                <tr><td>Скуби-Ду: Пираты на борту!</td><td>Мультфильм</td><td>2006</td><td>71</td></tr>
-                <tr><td>Расслабься, Скуби-Ду!</td><td>Мультфильм</td><td>2007</td><td>72</td></tr>
-                <tr><td>Скуби-Ду и король гоблинов</td><td>Мультфильм</td><td>2008</td><td>75</td></tr>
-                <tr><td>Скуби-Ду и меч самурая</td><td>Мультфильм</td><td>2009</td><td>74</td></tr>
-                <tr><td>Скуби-Ду: Тайна начинается</td><td>Фильм</td><td>2009</td><td>82</td></tr>
-                <tr><td>Скуби-Ду: Абракадабра-Ду</td><td>Мультфильм</td><td>2010</td><td>76</td></tr>
-                <tr><td>Скуби-Ду: Летний лагерь</td><td>Мультфильм</td><td>2010</td><td>72</td></tr>
-                <tr><td>Скуби-Ду: Проклятие озерного монстра</td><td>Фильм</td><td>2010</td><td>79</td></tr>
-                <tr><td>Скуби-Ду и легенда о Фантозавре</td><td>Мультфильм</td><td>2011</td><td>75</td></tr>
-                <tr><td>Скуби-Ду: Музыка вампира</td><td>Мультфильм</td><td>2012</td><td>79</td></tr>
-                <tr><td>Скуби-Ду: Под куполом цирка</td><td>Мультфильм</td><td>2012</td><td>80</td></tr>
-                <tr><td>Скуби-Ду: Маска синего сокола</td><td>Мультфильм</td><td>2013</td><td>78</td></tr>
-                <tr><td>Скуби-Ду: Загадочная карта</td><td>Мультфильм</td><td>2013</td><td>42</td></tr>
-                <tr><td>Скуби-Ду: Страх сцены</td><td>Мультфильм</td><td>2013</td><td>75</td></tr>
-                <tr><td>Скуби-Ду: Тайна рестлмании</td><td>Мультфильм</td><td>2014</td><td>84</td></tr>
-                <tr><td>Скуби-Ду: Франкен-монстр</td><td>Мультфильм</td><td>2014</td><td>74</td></tr>
-                <tr><td>Скуби-Ду: Безумие лунного монстра</td><td>Мультфильм</td><td>2015</td><td>80</td></tr>
-                <tr><td>Скуби-Ду и KISS: Тайна рок-н-ролла</td><td>Мультфильм</td><td>2015</td><td>79</td></tr>
-                <tr><td>Лего Скуби-Ду: Призрачный Голливуд</td><td>Мультфильм</td><td>2016</td><td>75</td></tr>
-                <tr><td>Скуби-Ду: Проклятие демона скорости</td><td>Мультфильм</td><td>2016</td><td>80</td></tr>
-                <tr><td>Скуби-Ду: На Диком Западе</td><td>Мультфильм</td><td>2017</td><td>79</td></tr>
-                <tr><td>Лего Скуби-Ду: Улетный пляж</td><td>Мультфильм</td><td>2017</td><td>77</td></tr>
-                <tr><td>Скуби-Ду и Бэтмен</td><td>Мультфильм</td><td>2018</td><td>75</td></tr>
-                <tr><td>Скуби-Ду и призрак гурмана</td><td>Мультфильм</td><td>2018</td><td>77</td></tr>
-                <tr><td>Скуби-Ду и проклятие тринадцатого призрака</td><td>Мультфильм</td><td>2019</td><td>82</td></tr>
-                <tr><td>Скуби-Ду: Возвращение на остров мертвецов</td><td>Мультфильм</td><td>2019</td><td>80</td></tr>
-                <tr><td>Скуби-Ду!</td><td>Мультфильм</td><td>2020</td><td>93</td></tr>
-                <tr><td>Счастливого Хэллоуина, Скуби-Ду!</td><td>Мультфильм</td><td>2020</td><td>76</td></tr>
-                <tr><td>Скуби-Ду: Меч и Скуби</td><td>Мультфильм</td><td>2021</td><td>76</td></tr>
-                <tr><td>Скуби-Ду и Кураж — трусливый пес</td><td>Мультфильм</td><td>2021</td><td>78</td></tr>
-                <tr><td>Скуби-Ду: Кошелек или жизнь!</td><td>Мультфильм</td><td>2022</td><td>72</td></tr>
-                <tr><td>Скуби-Ду и Крипто</td><td>Мультфильм</td><td>2023</td><td>78</td></tr>
-                <tr><td>Скуби-Ду едет в Голливуд</td><td>Спецвыпуск</td><td>1979</td><td>49</td></tr>
-                <tr><td>Проект Скуби-Ду</td><td>Спецвыпуск</td><td>1999</td><td>17</td></tr>
-                <tr><td>Ночь живого Скуби-Ду</td><td>Спецвыпуск</td><td>2001</td><td>14</td></tr>
-            </tbody>
-        </table>
-    </main>
+    <details open>
+        <summary>График</summary>
+        <form id="graphForm">
+            <p><b>Значение по оси OX</b></p>
+            <label><input type="radio" id="xType" name="x" value="type" checked> Тип</label><br>
+            <label><input type="radio" id="xYear" name="x" value="year"> Год выпуска</label>
+            <p><b>Значение по оси OY</b></p>
+            <label><input type="checkbox" id="yMax" name="y" value="max"> Максимальная продолжительность</label><br>
+            <label><input type="checkbox" id="yMin" name="y" value="min"> Минимальная продолжительность</label><br>
+            <label><input type="checkbox" id="yAvg" name="y" value="avg"> Средняя продолжительность</label>
+            <p><input type="button" id="buildGraph" value="Построить"></p>
+        </form>
+        <p id="graph">Здесь будет график</p>
+    </details>
+    <hr>
+    <details open>
+        <summary>Фильтр</summary>
+        <form id="filterForm">
+            <p><label>Название: <input type="text" id="title" name="title"></label></p>
+            <p><label>Тип: <input type="text" id="type" name="type"></label></p>
+            <p>
+                Год выпуска:
+                <label>от <input type="text" id="yearFrom" name="yearFrom" size="4" maxlength="4"></label>
+                <label>до <input type="text" id="yearTo" name="yearTo" size="4" maxlength="4"></label>
+            </p>
+            <p>
+                Продолжительность:
+                <label>от <input type="text" id="durationFrom" name="durationFrom" size="3" maxlength="3"></label>
+                <label>до <input type="text" id="durationTo" name="durationTo" size="3" maxlength="3"></label>
+            </p>
+            <input type="button" id="filterButton" value="Найти">
+            <input type="reset" id="resetFilter" value="Очистить">
+        </form>
+    </details>
+    <hr>
+    <details open>
+        <summary>Сортировка</summary>
+        <form id="sortForm">
+            <p>
+                <label>
+                    Первый уровень:
+                    <select id="sort1" name="sort1">
+                        <option value="none">Нет</option>
+                        <option value="title">Название</option>
+                        <option value="type">Тип</option>
+                        <option value="year">Год выпуска</option>
+                        <option value="duration">Продолжительность</option>
+                    </select>
+                </label>
+                <label>По убыванию <input type="checkbox" id="desc1" name="desc1"></label>
+            </p>
+            <p>
+                <label>
+                    Второй уровень:
+                    <select id="sort2" name="sort2">
+                        <option value="none">Нет</option>
+                        <option value="title">Название</option>
+                        <option value="type">Тип</option>
+                        <option value="year">Год выпуска</option>
+                        <option value="duration">Продолжительность</option>
+                    </select>
+                </label>
+                <label>По убыванию <input type="checkbox" id="desc2" name="desc2"></label>
+            </p>
+            <p>
+                <label>
+                    Третий уровень:
+                    <select id="sort3" name="sort3">
+                        <option value="none">Нет</option>
+                        <option value="title">Название</option>
+                        <option value="type">Тип</option>
+                        <option value="year">Год выпуска</option>
+                        <option value="duration">Продолжительность</option>
+                    </select>
+                </label>
+                <label>По убыванию <input type="checkbox" id="desc3" name="desc3"></label>
+            </p>
+            <input type="button" id="sortButton" value="Сортировать">
+        </form>
+    </details>
+    <hr>
+    <h2>Список мультфильмов и фильмов</h2>
+    <table id="movieTable" border="1" cellpadding="5">
+        <thead>
+            <tr>
+                <th>Название</th>
+                <th>Тип</th>
+                <th>Год выпуска</th>
+                <th>Продолжительность, мин</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Скуби-Ду и братья Бу</td><td>Мультфильм</td><td>1987</td><td>93</td></tr>
+            <tr><td>Скуби-Ду и школа монстров</td><td>Мультфильм</td><td>1988</td><td>92</td></tr>
+            <tr><td>Скуби-Ду и упорный оборотень</td><td>Мультфильм</td><td>1988</td><td>92</td></tr>
+            <tr><td>Скуби-Ду: Арабские ночи</td><td>Мультфильм</td><td>1994</td><td>69</td></tr>
+            <tr><td>Скуби-Ду на острове мертвецов</td><td>Мультфильм</td><td>1998</td><td>77</td></tr>
+            <tr><td>Скуби-Ду и призрак ведьмы</td><td>Мультфильм</td><td>1999</td><td>66</td></tr>
+            <tr><td>Скуби-Ду и нашествие инопланетян</td><td>Мультфильм</td><td>2000</td><td>74</td></tr>
+            <tr><td>Скуби-Ду и киберпогоня</td><td>Мультфильм</td><td>2001</td><td>74</td></tr>
+            <tr><td>Скуби-Ду</td><td>Фильм</td><td>2002</td><td>86</td></tr>
+            <tr><td>Скуби-Ду и легенда о вампире</td><td>Мультфильм</td><td>2003</td><td>72</td></tr>
+            <tr><td>Скуби-Ду и монстр из Мексики</td><td>Мультфильм</td><td>2003</td><td>75</td></tr>
+            <tr><td>Скуби-Ду 2: Монстры на свободе</td><td>Фильм</td><td>2004</td><td>93</td></tr>
+            <tr><td>Скуби-Ду и Лох-несское чудовище</td><td>Мультфильм</td><td>2004</td><td>74</td></tr>
+            <tr><td>Алоха, Скуби-Ду!</td><td>Мультфильм</td><td>2005</td><td>74</td></tr>
+            <tr><td>Скуби-Ду: Где моя мумия?</td><td>Мультфильм</td><td>2005</td><td>75</td></tr>
+            <tr><td>Скуби-Ду: Пираты на борту!</td><td>Мультфильм</td><td>2006</td><td>71</td></tr>
+            <tr><td>Расслабься, Скуби-Ду!</td><td>Мультфильм</td><td>2007</td><td>72</td></tr>
+            <tr><td>Скуби-Ду и король гоблинов</td><td>Мультфильм</td><td>2008</td><td>75</td></tr>
+            <tr><td>Скуби-Ду и меч самурая</td><td>Мультфильм</td><td>2009</td><td>74</td></tr>
+            <tr><td>Скуби-Ду: Тайна начинается</td><td>Фильм</td><td>2009</td><td>82</td></tr>
+            <tr><td>Скуби-Ду: Абракадабра-Ду</td><td>Мультфильм</td><td>2010</td><td>76</td></tr>
+            <tr><td>Скуби-Ду: Летний лагерь</td><td>Мультфильм</td><td>2010</td><td>72</td></tr>
+            <tr><td>Скуби-Ду: Проклятие озерного монстра</td><td>Фильм</td><td>2010</td><td>79</td></tr>
+            <tr><td>Скуби-Ду и легенда о Фантозавре</td><td>Мультфильм</td><td>2011</td><td>75</td></tr>
+            <tr><td>Скуби-Ду: Музыка вампира</td><td>Мультфильм</td><td>2012</td><td>79</td></tr>
+            <tr><td>Скуби-Ду: Под куполом цирка</td><td>Мультфильм</td><td>2012</td><td>80</td></tr>
+            <tr><td>Скуби-Ду: Маска синего сокола</td><td>Мультфильм</td><td>2013</td><td>78</td></tr>
+            <tr><td>Скуби-Ду: Загадочная карта</td><td>Мультфильм</td><td>2013</td><td>42</td></tr>
+            <tr><td>Скуби-Ду: Страх сцены</td><td>Мультфильм</td><td>2013</td><td>75</td></tr>
+            <tr><td>Скуби-Ду: Тайна рестлмании</td><td>Мультфильм</td><td>2014</td><td>84</td></tr>
+            <tr><td>Скуби-Ду: Франкен-монстр</td><td>Мультфильм</td><td>2014</td><td>74</td></tr>
+            <tr><td>Скуби-Ду: Безумие лунного монстра</td><td>Мультфильм</td><td>2015</td><td>80</td></tr>
+            <tr><td>Скуби-Ду и KISS: Тайна рок-н-ролла</td><td>Мультфильм</td><td>2015</td><td>79</td></tr>
+            <tr><td>Лего Скуби-Ду: Призрачный Голливуд</td><td>Мультфильм</td><td>2016</td><td>75</td></tr>
+            <tr><td>Скуби-Ду: Проклятие демона скорости</td><td>Мультфильм</td><td>2016</td><td>80</td></tr>
+            <tr><td>Скуби-Ду: На Диком Западе</td><td>Мультфильм</td><td>2017</td><td>79</td></tr>
+            <tr><td>Лего Скуби-Ду: Улетный пляж</td><td>Мультфильм</td><td>2017</td><td>77</td></tr>
+            <tr><td>Скуби-Ду и Бэтмен</td><td>Мультфильм</td><td>2018</td><td>75</td></tr>
+            <tr><td>Скуби-Ду и призрак гурмана</td><td>Мультфильм</td><td>2018</td><td>77</td></tr>
+            <tr><td>Скуби-Ду и проклятие тринадцатого призрака</td><td>Мультфильм</td><td>2019</td><td>82</td></tr>
+            <tr><td>Скуби-Ду: Возвращение на остров мертвецов</td><td>Мультфильм</td><td>2019</td><td>80</td></tr>
+            <tr><td>Скуби-Ду!</td><td>Мультфильм</td><td>2020</td><td>93</td></tr>
+            <tr><td>Счастливого Хэллоуина, Скуби-Ду!</td><td>Мультфильм</td><td>2020</td><td>76</td></tr>
+            <tr><td>Скуби-Ду: Меч и Скуби</td><td>Мультфильм</td><td>2021</td><td>76</td></tr>
+            <tr><td>Скуби-Ду и Кураж — трусливый пес</td><td>Мультфильм</td><td>2021</td><td>78</td></tr>
+            <tr><td>Скуби-Ду: Кошелек или жизнь!</td><td>Мультфильм</td><td>2022</td><td>72</td></tr>
+            <tr><td>Скуби-Ду и Крипто</td><td>Мультфильм</td><td>2023</td><td>78</td></tr>
+            <tr><td>Скуби-Ду едет в Голливуд</td><td>Спецвыпуск</td><td>1979</td><td>49</td></tr>
+            <tr><td>Проект Скуби-Ду</td><td>Спецвыпуск</td><td>1999</td><td>17</td></tr>
+            <tr><td>Ночь живого Скуби-Ду</td><td>Спецвыпуск</td><td>2001</td><td>14</td></tr>
+        </tbody>
+    </table>
     <hr>
     <footer>
         <p>Разработчик: Ноздрин Никита Валерьевич</p>
@@ -158,4 +163,3 @@
     </footer>
 </body>
 </html>
-
