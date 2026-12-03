@@ -31,16 +31,16 @@
         <summary>Фильтр</summary>
         <form id="filterForm">
             <p><label>Название: <input type="text" id="title" name="title"></label></p>
-            <p><label>Тип: <input type="number" id="type" name="type"></label></p>
+            <p><label>Тип: <input type="text" id="type" name="type"></label></p>
             <p>
                 Год выпуска:
-                <label>от <input type="number" id="yearFrom" name="yearFrom" min = 1 max = 30 maxlength="4"></label>
-                <label>до <input type="number" id="yearTo" name="yearTo" min = 1 max = 30 maxlength="4"></label>
+                <label>от <input type="number" id="yearFrom" name="yearFrom" min = 1900 max = 2100 ></label>
+                <label>до <input type="number" id="yearTo" name="yearTo" min = 1900 max = 2100 ></label>
             </p>
             <p>
                 Продолжительность:
-                <label>от <input type="number" id="durationFrom" name="durationFrom" min = 1 max = 30 maxlength="3"></label>
-                <label>до <input type="number" id="durationTo" name="durationTo" min = 1 max = 30 maxlength="3"></label>
+                <label>от <input type="number" id="durationFrom" name="durationFrom" min = 0 max = 300 ></label>
+                <label>до <input type="number" id="durationTo" name="durationTo" min = 0 max = 300 ></label>
             </p>
             <input type="button" id="filterButton" value="Найти">
             <input type="reset" id="resetFilter" value="Очистить">
